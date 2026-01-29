@@ -1,0 +1,5 @@
+# Real-Time Horn Detection Requirements
+numpy
+librosa
+sounddevice
+onnxruntime

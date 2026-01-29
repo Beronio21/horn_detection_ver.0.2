@@ -1,0 +1,25 @@
+{
+  "sample_rate": 16000,
+  "duration": 2.0,
+  "max_audio_length": 32000,
+  "n_fft": 1024,
+  "hop_length": 512,
+  "n_mels": 128,
+  "f_min": 50,
+  "f_max": 8000,
+  "input_shape": [
+    1,
+    1,
+    128,
+    63
+  ],
+  "threshold": 0.5,
+  "model_info": {
+    "val_loss": 0.07617152482271194,
+    "val_acc": 1.0,
+    "test_accuracy": 0.9696969696969697,
+    "test_precision": 1.0,
+    "test_recall": 0.9230769230769231,
+    "test_f1": 0.96
+  }
+}
